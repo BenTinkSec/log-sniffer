@@ -1,5 +1,0 @@
-TODO
-- sutvarkyti README
-- patikrinti 02:13 prisijungimą. backup paskyra naktį neturėtų jungtis??
-- senas puslapis: https://bentinksec.github.io/
-  (ištrinti prieš keliant!!)
