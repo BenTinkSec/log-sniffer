@@ -1,0 +1,11 @@
+2026-11-16 08:12:04 lab-srv sshd[1021]: Accepted password for user01 from 192.0.2.10 port 50112 ssh2
+2026-11-16 12:40:51 lab-srv sshd[1188]: Failed password for user02 from 192.0.2.23 port 50410 ssh2
+2026-11-16 12:41:02 lab-srv sshd[1188]: Accepted password for user02 from 192.0.2.23 port 50410 ssh2
+2026-11-17 01:58:11 lab-srv sshd[1402]: Failed password for backup from 203.0.113.77 port 41822 ssh2
+2026-11-17 01:58:14 lab-srv sshd[1402]: Failed password for backup from 203.0.113.77 port 41822 ssh2
+2026-11-17 01:58:19 lab-srv sshd[1403]: Failed password for backup from 203.0.113.77 port 41830 ssh2
+2026-11-17 01:58:23 lab-srv sshd[1403]: Failed password for backup from 203.0.113.77 port 41830 ssh2
+2026-11-17 01:58:28 lab-srv sshd[1404]: Failed password for backup from 203.0.113.77 port 41841 ssh2
+2026-11-17 01:58:33 lab-srv sshd[1404]: Failed password for backup from 203.0.113.77 port 41841 ssh2
+2026-11-17 02:13:07 lab-srv sshd[1419]: Accepted password for backup from 203.0.113.77 port 41902 ssh2
+2026-11-17 09:05:33 lab-srv sshd[1560]: Accepted password for user01 from 192.0.2.10 port 50977 ssh2
