@@ -14,7 +14,7 @@ python3 log_sniffer.py kelias/iki/auth.log
 - daug nesėkmingų bandymų iš to paties IP
 - sėkmingus prisijungimus naktį
 
-Nustatymai: `rules.json` faile.
+Nustatymai: `rules.json`.
 
 ---
 
